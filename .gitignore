@@ -1,0 +1,24 @@
+# Build directories
+build/
+**/build/
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# ESP-IDF
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults
